@@ -49,11 +49,8 @@
     },
 
     "niri/workspaces": {
-        "format": "{icon}",
-        "format-icons": {
-            "active": "󰮯",
-            "default": ""
-        }
+        "format": "{value}",
+        "hide-empty": true
     },
 
     "cpu": {
