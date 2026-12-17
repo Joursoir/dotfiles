@@ -557,41 +557,43 @@ binds {
     // Mod+TouchpadScrollDown { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.02+"; }
     // Mod+TouchpadScrollUp   { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.02-"; }
 
-    // Number keys target workspace names, independent of each monitor's workspace order.
-    Mod+1 { focus-workspace 1; }
-    Mod+2 { focus-workspace 2; }
-    Mod+3 { focus-workspace 3; }
-    Mod+4 { focus-workspace 4; }
-    Mod+5 { focus-workspace 5; }
-    Mod+6 { focus-workspace 6; }
-    Mod+7 { focus-workspace 7; }
-    Mod+8 { focus-workspace 8; }
-    Mod+9 { focus-workspace 9; }
-    Mod+0 { focus-workspace 10; }
+    // Number keys target workspace names, which are global across monitors.
+    // Quoted references resolve by name; unquoted integers would mean
+    // "workspace at this position on the focused monitor".
+    Mod+1 { focus-workspace "1"; }
+    Mod+2 { focus-workspace "2"; }
+    Mod+3 { focus-workspace "3"; }
+    Mod+4 { focus-workspace "4"; }
+    Mod+5 { focus-workspace "5"; }
+    Mod+6 { focus-workspace "6"; }
+    Mod+7 { focus-workspace "7"; }
+    Mod+8 { focus-workspace "8"; }
+    Mod+9 { focus-workspace "9"; }
+    Mod+0 { focus-workspace "10"; }
 
     // Send the focused window without switching workspaces.
-    Mod+Shift+1 { move-window-to-workspace 1 focus=false; }
-    Mod+Shift+2 { move-window-to-workspace 2 focus=false; }
-    Mod+Shift+3 { move-window-to-workspace 3 focus=false; }
-    Mod+Shift+4 { move-window-to-workspace 4 focus=false; }
-    Mod+Shift+5 { move-window-to-workspace 5 focus=false; }
-    Mod+Shift+6 { move-window-to-workspace 6 focus=false; }
-    Mod+Shift+7 { move-window-to-workspace 7 focus=false; }
-    Mod+Shift+8 { move-window-to-workspace 8 focus=false; }
-    Mod+Shift+9 { move-window-to-workspace 9 focus=false; }
-    Mod+Shift+0 { move-window-to-workspace 10 focus=false; }
+    Mod+Shift+1 { move-window-to-workspace "1" focus=false; }
+    Mod+Shift+2 { move-window-to-workspace "2" focus=false; }
+    Mod+Shift+3 { move-window-to-workspace "3" focus=false; }
+    Mod+Shift+4 { move-window-to-workspace "4" focus=false; }
+    Mod+Shift+5 { move-window-to-workspace "5" focus=false; }
+    Mod+Shift+6 { move-window-to-workspace "6" focus=false; }
+    Mod+Shift+7 { move-window-to-workspace "7" focus=false; }
+    Mod+Shift+8 { move-window-to-workspace "8" focus=false; }
+    Mod+Shift+9 { move-window-to-workspace "9" focus=false; }
+    Mod+Shift+0 { move-window-to-workspace "10" focus=false; }
 
     // Send the focused window and follow it.
-    Mod+Ctrl+1 { move-window-to-workspace 1; }
-    Mod+Ctrl+2 { move-window-to-workspace 2; }
-    Mod+Ctrl+3 { move-window-to-workspace 3; }
-    Mod+Ctrl+4 { move-window-to-workspace 4; }
-    Mod+Ctrl+5 { move-window-to-workspace 5; }
-    Mod+Ctrl+6 { move-window-to-workspace 6; }
-    Mod+Ctrl+7 { move-window-to-workspace 7; }
-    Mod+Ctrl+8 { move-window-to-workspace 8; }
-    Mod+Ctrl+9 { move-window-to-workspace 9; }
-    Mod+Ctrl+0 { move-window-to-workspace 10; }
+    Mod+Ctrl+1 { move-window-to-workspace "1"; }
+    Mod+Ctrl+2 { move-window-to-workspace "2"; }
+    Mod+Ctrl+3 { move-window-to-workspace "3"; }
+    Mod+Ctrl+4 { move-window-to-workspace "4"; }
+    Mod+Ctrl+5 { move-window-to-workspace "5"; }
+    Mod+Ctrl+6 { move-window-to-workspace "6"; }
+    Mod+Ctrl+7 { move-window-to-workspace "7"; }
+    Mod+Ctrl+8 { move-window-to-workspace "8"; }
+    Mod+Ctrl+9 { move-window-to-workspace "9"; }
+    Mod+Ctrl+0 { move-window-to-workspace "10"; }
 
     // Switches focus between the current and the previous workspace.
     // Mod+Tab { focus-workspace-previous; }
