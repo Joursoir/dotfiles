@@ -35,7 +35,7 @@ niri:
 
 waybar:
 	mkdir -p "$(HOME)/.config/waybar"
-	$(COPY) dotconfig/waybar/config.jsonc dotconfig/waybar/style.css "$(HOME)/.config/waybar/"
+	$(COPY) -r dotconfig/waybar/. "$(HOME)/.config/waybar/"
 
 fonts:
 	$(COPY) -r fonts ~/.local/share
