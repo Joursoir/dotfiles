@@ -1,7 +1,7 @@
 MOVE = mv -i
 COPY = cp -i
 
-.PHONY: nop bash grub i3 polybar fonts
+.PHONY: nop bash grub i3 polybar niri fonts
 
 nop:
 	@echo "Please, look over Makefile before executing any targets."
@@ -28,6 +28,10 @@ i3:
 polybar:
 	$(MOVE) ~/.config/polybar/* ~/.config/polybar-old/.
 	$(COPY) -r dotconfig/polybar ~/.config/.
+
+niri:
+	$(MOVE) ~/.config/niri/config.kdl ~/.config/niri/config-old.kdl
+	$(COPY) dotconfig/niri/config.kdl ~/.config/niri/config.kdl
 
 fonts:
 	$(COPY) -r fonts ~/.local/share
