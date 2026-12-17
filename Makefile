@@ -1,7 +1,7 @@
 MOVE = mv -i
 COPY = cp -i
 
-.PHONY: nop bash grub i3 polybar niri fonts
+.PHONY: nop bash grub i3 polybar niri waybar fonts
 
 nop:
 	@echo "Please, look over Makefile before executing any targets."
@@ -32,6 +32,10 @@ polybar:
 niri:
 	$(MOVE) ~/.config/niri/config.kdl ~/.config/niri/config-old.kdl
 	$(COPY) dotconfig/niri/config.kdl ~/.config/niri/config.kdl
+
+waybar:
+	mkdir -p "$(HOME)/.config/waybar"
+	$(COPY) dotconfig/waybar/config.jsonc dotconfig/waybar/style.css "$(HOME)/.config/waybar/"
 
 fonts:
 	$(COPY) -r fonts ~/.local/share
