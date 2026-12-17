@@ -32,6 +32,8 @@ exec --no-startup-id "/usr/lib/mate-polkit/polkit-mate-authentication-agent-1"
 # Do not shutdown screen when there is no action
 exec_always --no-startup-id xset s off -dpms
 
+exec_always --no-startup-id joplin --profile ~/.config/joplin-desktop/ server start
+
 # Key bindings for taking a screenshot
 bindsym --release Print exec "scregcp ~/Pictures/screenshots/" 
 bindsym --release $mod+Print exec "scregcp -s ~/Pictures/screenshots/" 
