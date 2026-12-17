@@ -251,16 +251,16 @@ layout {
     }
 }
 
-// Odd workspaces prefer DP-2; even workspaces prefer HDMI-A-1.
-// Use the other external display if available, then fall back to the laptop.
+// All workspaces open on DP-2; move them between monitors with Mod+P.
+// Fall back to the other external display if unavailable, then the laptop.
 workspace "1" {
     open-on-output "DP-2"
     open-on-output "HDMI-A-1"
     open-on-output "eDP-1"
 }
 workspace "2" {
-    open-on-output "HDMI-A-1"
     open-on-output "DP-2"
+    open-on-output "HDMI-A-1"
     open-on-output "eDP-1"
 }
 workspace "3" {
@@ -269,8 +269,8 @@ workspace "3" {
     open-on-output "eDP-1"
 }
 workspace "4" {
-    open-on-output "HDMI-A-1"
     open-on-output "DP-2"
+    open-on-output "HDMI-A-1"
     open-on-output "eDP-1"
 }
 workspace "5" {
@@ -279,8 +279,8 @@ workspace "5" {
     open-on-output "eDP-1"
 }
 workspace "6" {
-    open-on-output "HDMI-A-1"
     open-on-output "DP-2"
+    open-on-output "HDMI-A-1"
     open-on-output "eDP-1"
 }
 workspace "7" {
@@ -289,8 +289,8 @@ workspace "7" {
     open-on-output "eDP-1"
 }
 workspace "8" {
-    open-on-output "HDMI-A-1"
     open-on-output "DP-2"
+    open-on-output "HDMI-A-1"
     open-on-output "eDP-1"
 }
 workspace "9" {
@@ -299,8 +299,8 @@ workspace "9" {
     open-on-output "eDP-1"
 }
 workspace "10" {
-    open-on-output "HDMI-A-1"
     open-on-output "DP-2"
+    open-on-output "HDMI-A-1"
     open-on-output "eDP-1"
 }
 
