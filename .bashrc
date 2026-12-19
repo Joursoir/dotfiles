@@ -4,12 +4,12 @@
 # Bash executes this file on interactive non-login shell
 #
 
-# If not running interactively, don't do anything
-[[ $- != *i* ]] && return
-
 # Add `~/bin` to the `$PATH`
 export PATH="$HOME/bin:$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.local/share/solana/install/active_release/bin:$PATH"
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
 
 # Load the shell dotfiles
 for file in ~/.{aliases,bash_prompt}; do
