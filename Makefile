@@ -8,6 +8,10 @@ nop:
 	@echo "They can overwrite your script. Be careful!"
 
 bash:
+	@if [ -f .bashrc.local ]; then \
+		[ ! -f ~/.bashrc.local ] || $(MOVE) ~/.bashrc.local ~/.bashrc.local-old || exit 1; \
+		$(COPY) -p .bashrc.local ~/; \
+	fi
 	$(MOVE) ~/.bashrc ~/.bashrc-old
 	$(COPY) .bashrc ~
 	$(MOVE) ~/.bash_profile ~/.bash_profile-old

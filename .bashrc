@@ -11,6 +11,8 @@ export PATH="$HOME/.local/share/solana/install/active_release/bin:$PATH"
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
+[[ -r "$HOME/.bashrc.local" ]] && source "$HOME/.bashrc.local"
+
 # Load the shell dotfiles
 for file in ~/.{aliases,bash_prompt}; do
 	[ -r "$file" ] && [ -f "$file" ] && source "$file"
